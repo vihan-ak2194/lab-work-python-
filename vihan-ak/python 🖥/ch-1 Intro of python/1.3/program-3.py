@@ -1,0 +1,6 @@
+num1=bool(input("enter any boolean value only :"))
+print("\n\nthis is conversion boolean to any other datatype : ")
+print("this is boolean value : ",num1)
+print("this is string value of boolean : ",str(num1))
+print("this is integer value of boolean : ",int(num1))               
+print("this is float value of boolean : ",float(num1))
